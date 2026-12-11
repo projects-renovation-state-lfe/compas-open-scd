@@ -81,8 +81,8 @@ importers:
         specifier: 0.27.0
         version: 0.27.0
       '@omicronenergy/oscd-editor-subscriber-databinding':
-        specifier: 0.0.6
-        version: 0.0.6
+        specifier: 0.0.7
+        version: 0.0.7
       '@omicronenergy/oscd-editor-subscriber-msgbinding':
         specifier: 0.0.4
         version: 0.0.4
@@ -960,6 +960,9 @@ packages:
   '@lit-labs/virtualizer@2.1.1':
     resolution: {integrity: sha512-JWxMwnlouLdwpw8spLTuax53WMnSP3xt0dCyxAS7GJr5Otda9MGgR/ghAdfwhSY75TmjbE1T2TqChwoGCw3ggw==}
 
+  '@lit/context@1.1.6':
+    resolution: {integrity: sha512-M26qDE6UkQbZA2mQ3RjJ3Gzd8TxP+/0obMgE5HfkfLhEEyYE3Bui4A5XHiGPjy0MUGAyxB3QgVuw2ciS0kHn6A==}
+
   '@lit/localize@0.11.4':
     resolution: {integrity: sha512-RRIwIX2tAm3+DuEndoXSJrFjGrAK5cb5IXo5K6jcJ6sbgD829B8rSqHC5MaKVUmXTVLIR1bk5IZOZDf9wFereA==}
 
@@ -1324,9 +1327,13 @@ packages:
 
   '@omicronenergy/oscd-api@0.1.3':
     resolution: {integrity: sha512-+bXly0FU+SrfQ8zElC5E+I61ly9ssZfWcGXfT+iK0xrJtQl61pKthge3Njq6VGixwFqwu1WETALcEec0TpkRgg==}
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
 
   '@omicronenergy/oscd-background-editv1@0.0.6':
     resolution: {integrity: sha512-t/dSSYhrOkbK7zxEXb5iP4au9VN9M0J8tA/LnY+BP4AsxMuIACnMDoeyauBrGVfPf3vIP1Dd1x1olxz23fKEWg==}
+
+  '@omicronenergy/oscd-background-editv1@0.0.7':
+    resolution: {integrity: sha512-Kdsf/HVPVmKeYc5WsLydLM/FZR++ZX3esS4RO4dFsMQExIvvznsAyIu1GXDgM2mTUmPWvk8FKJ3NrP3/PbQv5A==}
 
   '@omicronenergy/oscd-editor-source@0.0.1':
     resolution: {integrity: sha512-z1hDJhCjbcqTAll4VWNQlbmcYEQP1OPjma2aopi1tKy8Er38SR1OjqYLZyOtgq9Q6zrOXlkpTkiRxswrK+SJJA==}
@@ -1334,32 +1341,45 @@ packages:
   '@omicronenergy/oscd-editor-source@0.0.3':
     resolution: {integrity: sha512-PJE0X9sO6jAwtObCiKYMZg7+Q2oXe0u4Ny3ihYwOmRYE/q8BX+dErNTtdo64YTfIVYNvCBWwPkxlVQd5a5ueWA==}
 
-  '@omicronenergy/oscd-editor-subscriber-databinding@0.0.6':
-    resolution: {integrity: sha512-92OIvUCC2UaJpMKYKHpDKUtznsvSVesUmlqP6lmXHC5MJ65gl6/+6NALSC4ki4x5n0ICZrBshj8FXjvDZjfsng==}
+  '@omicronenergy/oscd-editor-source@0.0.5':
+    resolution: {integrity: sha512-Qwdi0QaNbxOKHM0iZor02g3rD+rUtcX3FGH1TtK5Ch28GfRWkV849IJk03FjCuIPXLn8jD9YPHMxi1dNekw9XA==}
+
+  '@omicronenergy/oscd-editor-subscriber-databinding@0.0.7':
+    resolution: {integrity: sha512-3xQUoJBaGcGgvvcREpWLnc2MDGsGlkoSibcGBYnBbF96Uwfbww2ve2epuLiDT3FX7Ol7yQJ0PU+M1TsD1wObwg==}
 
   '@omicronenergy/oscd-editor-subscriber-msgbinding@0.0.4':
     resolution: {integrity: sha512-8ayG2gdVLwjRHteCn1XLu8AqWxGABhEIpQrjZF73aIkunOdQyt3LQ6opT2fUBjvn4GOIuP+zl9KIWhWtTojy5g==}
 
   '@omicronenergy/oscd-editor@1.7.1':
     resolution: {integrity: sha512-oPhfvEXS4ZsBJJzD5xggIRG69W0bEpM3GNzabunR060qUkBhR5K90N7RSTvCy8Wu3YZgr2Aw+RKRtfbXF1P39Q==}
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
 
   '@omicronenergy/oscd-material-web-base@2.4.1':
     resolution: {integrity: sha512-hL+Vg3TYyZqnha+7NLdX1Rqvl9a7jyx9tt54YD3viZbJRbGggqUeQBwNkvpAA94958nhcjszvY+T/LjtplsO+Q==}
+
+  '@omicronenergy/oscd-material-web-base@2.5.1':
+    resolution: {integrity: sha512-xIaK+UO/DyLu4j0L/MZmyR1wglCkGQ10LQanmSvLxBhfuDJYbcB4F5bj9MNnq4acvRc0/scAT6AidfExbHf7Sw==}
 
   '@omicronenergy/oscd-menu-commons@0.0.1':
     resolution: {integrity: sha512-+vl3UkDUZkqPUe/Mc2nmPhEE2IIIBV6LZWbRLqiZTn/m07H2isk4Hy78X+fWNM4H54agMZ6egFkWT49C+hKgdw==}
 
   '@omicronenergy/oscd-menu-open@0.0.6':
     resolution: {integrity: sha512-3AQp8nF3RpfoICNq4qxJAMRC0Ifqq2+SrzTwyV3YXcjOpLcxKWYYVdlWEo+hUjjn0nnoWB1+Doz6tGWfZeqOvg==}
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
 
   '@omicronenergy/oscd-menu-save@0.0.1':
     resolution: {integrity: sha512-g0Bl7NOflkbhAidqXSIpyjgiDr5aDernct14zkAIZI9P6zRgs1T2pTJCJddsfzgCvrdRVLKgO8NvgAozrGQ/Qw==}
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
 
   '@omicronenergy/oscd-menu-save@0.0.2':
     resolution: {integrity: sha512-+r9ZldhrrIwzGTbE4AY5bQeKDIGmoMawyNbDpYXMvHA7TjunyDWgOm1LgfW1IACMOnWyDmJqBnFJNujwtbqd1Q==}
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
 
   '@omicronenergy/oscd-scl-dialogs@0.0.13':
     resolution: {integrity: sha512-fduC7lpEaH+07CD4j0nzT+qg+dP1U5/EDEGQtue3VERvoPeee9cvZVEMh1+GFjdlTj1kIeuYSH9LIeePpROKsg==}
+
+  '@omicronenergy/oscd-scl-dialogs@0.0.16':
+    resolution: {integrity: sha512-se0DG/awY531Dw/FrIWBs+IJAdH0fXa6Sctg5Lv8tf+oeL+Lvfx0yW6gjw+Yrdo+ymPo7Tr4QqI1th0TuC7ZAQ==}
 
   '@omicronenergy/oscd-shell@0.0.10':
     resolution: {integrity: sha512-DZb6iWd9OPC7qXutl3zJHhOl8nYzuaoVD/v515uDtfQTttUKQV82xb94Ma9zhWo/RIOulvZSdU2Wwq4j7iCs9A==}
@@ -1370,11 +1390,17 @@ packages:
   '@omicronenergy/oscd-shell@0.0.13':
     resolution: {integrity: sha512-bJuXdTIdEtqJ+uWk+K8MOMDViyYmCa6d1gIbVHhss+X4hUEod3u/4vSWbd2/55YHkwCMsgWrOkfH6G0UG/YOZA==}
 
+  '@omicronenergy/oscd-shell@0.0.18':
+    resolution: {integrity: sha512-KiDRSw+Q6S5U+RPqrX6oDcU/Y85S6Dok469V4dqnJpP2evWqsxvZvJJ2DmuewzQ5VcUNzHmNb0SwdVDiUKj1kg==}
+
   '@omicronenergy/oscd-shell@0.0.7':
     resolution: {integrity: sha512-R+QuNLyxCMy+MeQ9Vecn/4Zlw9hwBpJLEDNGsGk2oODQOCJzfB9Dl93I8nr5VD4pEbP5pDKMO5kWOHN7A277GA==}
 
   '@omicronenergy/oscd-shell@0.0.8':
     resolution: {integrity: sha512-0kT3iNHHGCFy0Ow0iqXX+VPdM6nvzNmnXj3DfzfpmVGjuc1RqyLqOF5iSilDRxBNhJcuZuX4LIn2uuE5kpXCpA==}
+
+  '@omicronenergy/oscd-test-utils@0.0.11':
+    resolution: {integrity: sha512-Ic0yH7QgV3SIY/+whuh49bxTmuz+T1aJlXmDxLqPPUkipypoef/MYTn5Wn8OYiWvhrfdz2YKqguvuh9QhDGiFw==}
 
   '@omicronenergy/oscd-test-utils@0.0.7':
     resolution: {integrity: sha512-wK/t1+QBJVMT9JnOkgR6xbkB0w7Cnv7OhF0id8sS9Btv+5Bmf/5sRIi1yA9EIDEH3wtXb8vd3PiYd3LhvnawGA==}
@@ -1393,6 +1419,9 @@ packages:
 
   '@omicronenergy/oscd-ui@0.0.9':
     resolution: {integrity: sha512-ziRUJWVxm7aAMPcNVnsFQCjkYWNsKWVRdHoizKEsXz14SQJUYEMLSO9fnmwn74VIqqCWF5Y1YS0QR7v4DDK/1g==}
+
+  '@omicronenergy/oscd-ui@0.1.4':
+    resolution: {integrity: sha512-cFhKwGQLAW+ItckhlatfnoZ+/zJdFAL2W+8I3u0qhJC+uthBXMUlDFxfocuzdZFv1II2abB6t113SVv1yCPcxA==}
 
   '@open-wc/building-utils@2.21.1':
     resolution: {integrity: sha512-wCyxkvkcA7vRwXJeyrIpRhDbBrVlPGAgYKsuG9n1Pyxt2aypthtZR+1q0+wPkr6h1ZYgJnM9CWQYe72AaAXxvw==}
@@ -2006,6 +2035,9 @@ packages:
 
   '@webcomponents/scoped-custom-element-registry@0.0.10':
     resolution: {integrity: sha512-wP4LF28aysE2Pq3NQRNQxko7Q0vOOwcoOSMg8FFI4S6z76UuXkYIc5ndC31dJMwso1/vSteL75LW2CEKedAJbA==}
+
+  '@webcomponents/scoped-custom-element-registry@0.0.11':
+    resolution: {integrity: sha512-O2VAVvWsiQgK3rmnNktP/3DauQ2rkUFqEZ3zckknce34NuLXj1mtVkbdelp7LYYW9J9OiQ871aHzoGTqEkdCgg==}
 
   '@webcomponents/shadycss@1.11.2':
     resolution: {integrity: sha512-vRq+GniJAYSBmTRnhCYPAPq6THYqovJ/gzGThWbgEZUQaBccndGTi1hdiUP15HzEco0I6t4RCtXyX0rsSmwgPw==}
@@ -5510,6 +5542,9 @@ packages:
   tslib@2.8.1:
     resolution: {integrity: sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w==}
 
+  tslib@2.9.1:
+    resolution: {integrity: sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==}
+
   tsscmp@1.0.6:
     resolution: {integrity: sha512-LxhtAkPDTkVCMQjt2h6eBVY28KCjikZqZfMcC15YBeNjkgUpdCfBu5HoiOTDu86v6smE8yOjyEktJ8hlbANHQA==}
     engines: {node: '>=0.6.x'}
@@ -7098,6 +7133,10 @@ snapshots:
       lit: 3.3.3
       tslib: 2.8.1
 
+  '@lit/context@1.1.6':
+    dependencies:
+      '@lit/reactive-element': 2.1.2
+
   '@lit/localize@0.11.4':
     dependencies:
       '@lit/reactive-element': 1.6.3
@@ -7995,6 +8034,17 @@ snapshots:
       - supports-color
       - utf-8-validate
 
+  '@omicronenergy/oscd-background-editv1@0.0.7':
+    dependencies:
+      '@omicronenergy/oscd-shell': 0.0.13
+      '@openscd/oscd-api': 0.1.6
+      '@openscd/oscd-editor': 1.8.0
+      tslib: 2.8.1
+    transitivePeerDependencies:
+      - bufferutil
+      - supports-color
+      - utf-8-validate
+
   '@omicronenergy/oscd-editor-source@0.0.1':
     dependencies:
       '@omicronenergy/oscd-api': 0.1.3
@@ -8033,19 +8083,38 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@omicronenergy/oscd-editor-subscriber-databinding@0.0.6':
+  '@omicronenergy/oscd-editor-source@0.0.5':
+    dependencies:
+      '@omicronenergy/oscd-background-editv1': 0.0.7
+      '@omicronenergy/oscd-menu-open': 0.0.6
+      '@omicronenergy/oscd-menu-save': 0.0.2
+      '@omicronenergy/oscd-shell': 0.0.13
+      '@omicronenergy/oscd-ui': 0.0.11
+      '@open-wc/scoped-elements': 3.0.10
+      '@openscd/oscd-api': 0.1.6
+      '@webcomponents/scoped-custom-element-registry': 0.0.10
+      ace-builds: 1.45.2
+      ace-custom-element: 1.6.5
+      lit: 3.3.3
+      tslib: 2.8.1
+    transitivePeerDependencies:
+      - bufferutil
+      - supports-color
+      - utf-8-validate
+
+  '@omicronenergy/oscd-editor-subscriber-databinding@0.0.7':
     dependencies:
       '@lit-labs/virtualizer': 2.1.1
       '@lit/localize': 0.12.2
-      '@omicronenergy/oscd-scl-dialogs': 0.0.13
-      '@omicronenergy/oscd-shell': 0.0.13
-      '@omicronenergy/oscd-ui': 0.0.12
+      '@omicronenergy/oscd-scl-dialogs': 0.0.16
+      '@omicronenergy/oscd-shell': 0.0.18
+      '@omicronenergy/oscd-ui': 0.1.4
       '@open-wc/scoped-elements': 3.0.10
       '@openscd/oscd-api': 0.1.6
       '@openscd/scl-lib': 2.0.2
-      '@webcomponents/scoped-custom-element-registry': 0.0.10
+      '@webcomponents/scoped-custom-element-registry': 0.0.11
       lit: 3.3.3
-      tslib: 2.8.1
+      tslib: 2.9.1
     transitivePeerDependencies:
       - bufferutil
       - supports-color
@@ -8075,6 +8144,13 @@ snapshots:
 
   '@omicronenergy/oscd-material-web-base@2.4.1':
     dependencies:
+      '@open-wc/scoped-elements': 3.0.10
+      lit: 3.3.3
+      tslib: 2.8.1
+
+  '@omicronenergy/oscd-material-web-base@2.5.1':
+    dependencies:
+      '@lit/context': 1.1.6
       '@open-wc/scoped-elements': 3.0.10
       lit: 3.3.3
       tslib: 2.8.1
@@ -8134,6 +8210,29 @@ snapshots:
       - utf-8-validate
 
   '@omicronenergy/oscd-scl-dialogs@0.0.13':
+    dependencies:
+      '@omicronenergy/oscd-editor-source': 0.0.3
+      '@omicronenergy/oscd-shell': 0.0.11
+      '@open-wc/scoped-elements': 3.0.10
+      '@openenergytools/filterable-lists': 1.2.0
+      '@openenergytools/scl-checkbox': 2.0.0
+      '@openenergytools/scl-select': 2.0.1
+      '@openenergytools/scl-text-field': 2.0.2
+      '@openscd/oscd-api': 0.1.6
+      '@openscd/oscd-editor': 1.8.0
+      '@openscd/scl-lib': 2.0.2
+      '@scopedelement/material-web': 3.12.0
+      '@webcomponents/scoped-custom-element-registry': 0.0.10
+      ace-builds: 1.45.2
+      ace-custom-element: 1.6.5
+      lit: 3.3.3
+      tslib: 2.8.1
+    transitivePeerDependencies:
+      - bufferutil
+      - supports-color
+      - utf-8-validate
+
+  '@omicronenergy/oscd-scl-dialogs@0.0.16':
     dependencies:
       '@omicronenergy/oscd-editor-source': 0.0.3
       '@omicronenergy/oscd-shell': 0.0.11
@@ -8218,6 +8317,27 @@ snapshots:
       - supports-color
       - utf-8-validate
 
+  '@omicronenergy/oscd-shell@0.0.18':
+    dependencies:
+      '@lit/localize': 0.12.2
+      '@omicronenergy/oscd-background-editv1': 0.0.7
+      '@omicronenergy/oscd-editor-source': 0.0.5
+      '@omicronenergy/oscd-menu-commons': 0.0.1
+      '@omicronenergy/oscd-menu-open': 0.0.6
+      '@omicronenergy/oscd-menu-save': 0.0.2
+      '@omicronenergy/oscd-test-utils': 0.0.11
+      '@omicronenergy/oscd-ui': 0.1.4
+      '@open-wc/scoped-elements': 3.0.10
+      '@openscd/oscd-api': 0.1.6
+      '@openscd/oscd-editor': 1.8.0
+      '@webcomponents/scoped-custom-element-registry': 0.0.10
+      lit: 3.3.3
+      tslib: 2.8.1
+    transitivePeerDependencies:
+      - bufferutil
+      - supports-color
+      - utf-8-validate
+
   '@omicronenergy/oscd-shell@0.0.7':
     dependencies:
       '@lit/localize': 0.12.2
@@ -8247,6 +8367,17 @@ snapshots:
       '@open-wc/scoped-elements': 3.0.10
       '@webcomponents/scoped-custom-element-registry': 0.0.10
       lit: 3.3.3
+      tslib: 2.8.1
+    transitivePeerDependencies:
+      - bufferutil
+      - supports-color
+      - utf-8-validate
+
+  '@omicronenergy/oscd-test-utils@0.0.11':
+    dependencies:
+      '@open-wc/testing': 4.0.0
+      '@openscd/oscd-api': 0.1.6
+      fast-check: 3.23.2
       tslib: 2.8.1
     transitivePeerDependencies:
       - bufferutil
@@ -8304,6 +8435,16 @@ snapshots:
       '@omicronenergy/oscd-material-web-base': 2.4.1
       '@open-wc/scoped-elements': 3.0.10
       '@webcomponents/scoped-custom-element-registry': 0.0.10
+      lit: 3.3.3
+      tslib: 2.8.1
+
+  '@omicronenergy/oscd-ui@0.1.4':
+    dependencies:
+      '@omicronenergy/oscd-material-web-base': 2.5.1
+      '@open-wc/scoped-elements': 3.0.10
+      '@openscd/oscd-api': 0.1.6
+      '@webcomponents/scoped-custom-element-registry': 0.0.10
+      ace-builds: 1.45.2
       lit: 3.3.3
       tslib: 2.8.1
 
@@ -9248,6 +9389,8 @@ snapshots:
       - utf-8-validate
 
   '@webcomponents/scoped-custom-element-registry@0.0.10': {}
+
+  '@webcomponents/scoped-custom-element-registry@0.0.11': {}
 
   '@webcomponents/shadycss@1.11.2': {}
 
@@ -13118,6 +13261,8 @@ snapshots:
   tslib@1.14.1: {}
 
   tslib@2.8.1: {}
+
+  tslib@2.9.1: {}
 
   tsscmp@1.0.6: {}
 
